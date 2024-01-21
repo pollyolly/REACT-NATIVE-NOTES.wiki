@@ -1,49 +1,17 @@
-### Basics
-
-### The Basics
-- [ ] Core Components
-  - [x] View
-  - [ ] Image
-  - [ ] ScrollView
-  - [x] TextInput
-- [x] React Fundamentals
-  - [ ] Function Component
-  - [x] Class Component
-  - [x] Custom Component
-  - [x] JSX
-  - [x] Props
-  - [x] State
-- [x] Handling Text Input
-- [ ] Using ScrollView
-- [ ] Using ListView
-- [x] Troubleshooting
-- [ ] Platform Specific Code
-### Design
-- [x] Style
-- [x] Height and Width
-- [ ] Layout with Flexbox
-- [ ] Images
-- [ ] Color References
-### Interaction
-- [ ] Handling Touches
-- [x] Navigating Between Screens
-- [ ] Animations
-- [ ] Gesture Responder System
-### Connectivity
-- [x] Networking
-- [ ] Security
-### Native Components
-- [x] Android Native UI Components
-- [ ] IOS Native UI Components
-- [ ] Direct Manipulation
-### Guides Android
-- [ ] Headless JS
-- [ ] Publishing to Google Play Store
-- [ ] Removing Default Permission
-### Guides IOS
-- [ ] Linking libraries
-- [ ] Running on Simulator
-- [ ] Communication between native and React Native
-- [ ] App Extension
-
+### Start Project
+Typescript Version
+```
+$ npx react-native@latest init MyProject
+```
+Javascript Version
+```
+$ npx react-native init MyProject --version 0.70
+```
+### React Navigation
+```
+$ npm install @react-navigation/native @react-navigation/native-stack
+$ npm install react-native-screens react-native-safe-area-context
+$ cd project-folder/ios
+$ pod install
+```
 
