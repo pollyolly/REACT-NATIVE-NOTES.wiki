@@ -15,3 +15,7 @@ $ cd project-folder/ios
 $ pod install
 ```
 
+### References
+
+[React Native Navigation](https://reactnative.dev/docs/navigation)
+
