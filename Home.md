@@ -4,6 +4,8 @@ Run on Emulator
 $ npx react-native start
 ```
 Run on Specific Device
+
+[Enable USB Debugging](https://help.airdroid.com/hc/en-us/articles/4412937828251-How-to-Enable-USB-debugging-on-Realme)
 ```
 $ adb devices
 $ npx react-native run-android --deviceId=3612f890
