@@ -1,4 +1,13 @@
 ### Start Project
+Run on Emulator
+```
+$ npx react-native start
+```
+Run on Specific Device
+```
+$ adb devices
+$ npx react-native run-android --deviceId=3612f890
+```
 Typescript Version
 ```
 $ npx react-native@latest init MyProject
